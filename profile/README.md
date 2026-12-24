@@ -1,8 +1,8 @@
-# Cybersecurity Enthusiasts from 42
+# Cybersecurity Enthusiasts CE
 
-Welcome to the official GitHub Organization for **Cybersecurity Enthusiasts from 42**.
+Welcome to the official GitHub Organization for **Cybersecurity Enthusiasts CE**, a community powered by **[RTACORP](https://rtacorp.co)**.
 
-We are a global community of students and alumni from the **42 Network**, united by a shared interest in **ethical hacking, Capture The Flag (CTF) challenges, penetration testing, and security research**.
+We are a global community of learners, practitioners, and researchers, united by a shared interest in **ethical hacking, Capture The Flag (CTF) challenges, penetration testing, and security research**.
 
 ---
 
@@ -15,11 +15,21 @@ We are a global community of students and alumni from the **42 Network**, united
 
 ---
 
+## Powered by RTACORP
+
+**RTACORP (Red Team Albania)** is an offensive security consultancy based in Tirana, Albania. Its work covers penetration testing, red teaming, threat intelligence, AI security, and security research.
+
+RTACORP supports this community because security grows stronger when knowledge is shared. Together, we want to give people a place to learn, practice legally, and work on projects with others.
+
+Learn more at **[rtacorp.co](https://rtacorp.co)**.
+
+---
+
 ## Community
 
-Join our discussions on Discord: [Cybersecurity Enthusiasts from 42](https://discord.gg/Th5KPV8xmZ)
+Join our discussions on Discord: [Cybersecurity Enthusiasts CE](https://discord.gg/Th5KPV8xmZ)
 
-Open to **all 42 students** and cybersecurity learners worldwide.
+Open to **everyone interested in cybersecurity**, from complete beginners to experienced professionals. New members fill in a short application before joining.
 
 ---
 
@@ -47,4 +57,12 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for full guidelines.
 
 ---
 
-If you find value in what we do, consider following the organization and sharing it with fellow 42 students and security enthusiasts.
+## Responsible Use
+
+Everything shared here is for education and authorized security testing. Only test systems you own or have written permission to test.
+
+---
+
+If you find value in what we do, consider following the organization and sharing it with fellow security enthusiasts.
+
+**Powered by [RTACORP](https://rtacorp.co)**
