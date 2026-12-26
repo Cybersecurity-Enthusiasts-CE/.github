@@ -27,7 +27,7 @@ Learn more at **[rtacorp.co](https://rtacorp.co)**.
 
 ## Community
 
-Join our discussions on Discord: [Cybersecurity Enthusiasts CE](https://discord.gg/Th5KPV8xmZ)
+Join our discussions on Discord: [Cybersecurity Enthusiasts CE](https://discord.gg/wsnfw6wwQv)
 
 Open to **everyone interested in cybersecurity**, from complete beginners to experienced professionals. New members fill in a short application before joining.
 
